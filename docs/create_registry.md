@@ -45,7 +45,8 @@ Notes:
 * If you should want to only use the registry on a single computer and
   not have an upstream repository at all, you can set `repository_url`
   to `"."` (or a corresponding File URI). This will configure the
-  created registry with itself as upstream repository.
+  created registry with itself as upstream repository. However, this
+  requires that you use the `register` command with `push = false`.
 
 ## Keyword Arguments
 
